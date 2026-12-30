@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Xcode の個人設定・ビルド成果物
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Swift Package Manager のキャッシュ（Package.resolved は含める）
+.build/
+.swiftpm/
+
+# モデル本体（約 3.4GB。GitHub には置けないので各自ダウンロードする）
+MyApp/Resources/gemma-4-e2b-it-4bit/
